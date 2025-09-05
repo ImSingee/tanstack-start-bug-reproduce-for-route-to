@@ -1,0 +1,32 @@
+# Node
+node_modules/
+dist/
+**/dist/
+*.log
+*.tsbuildinfo
+
+# Tanstack
+.DS_Store
+dist
+dist-ssr
+.nitro
+.tanstack
+.output
+.vinxi
+
+
+# Nx
+.nx/
+.tanstack/
+
+# Husky internal
+.husky/_/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db

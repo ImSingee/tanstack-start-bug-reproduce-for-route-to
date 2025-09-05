@@ -1,0 +1,7 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "portal",
+  "projectType": "application",
+  "root": "apps/portal",
+  "sourceRoot": "apps/portal/src"
+}
